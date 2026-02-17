@@ -1,0 +1,11 @@
+DELIMITER //
+
+CREATE PROCEDURE GetStudentGrades(IN studentID INT)
+BEGIN
+    SELECT c.course_name, e.grade
+    FROM enrollments e
+    JOIN courses c ON e.course_id = c.course_id
+    WHERE e.student_id = studentID;
+END //
+
+DELIMITER ;

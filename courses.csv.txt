@@ -1,0 +1,6 @@
+course_name,credits,instructor_id
+Database Systems,4,1
+Web Development,3,2
+Data Structures,4,1
+Operating Systems,4,3
+Computer Networks,3,2

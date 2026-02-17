@@ -1,0 +1,11 @@
+-- List all students
+SELECT * FROM students;
+
+-- Students with their courses
+SELECT * FROM student_course_details;
+
+-- Average grade count per course
+SELECT c.course_name, COUNT(e.student_id) AS total_students
+FROM enrollments e
+JOIN courses c ON e.course_id = c.course_id
+GROUP BY c.course_name;

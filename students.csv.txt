@@ -1,0 +1,5 @@
+first_name,last_name,email,date_of_birth
+Rahul,Sharma,rahul@gmail.com,2001-05-12
+Ananya,Verma,ananya@gmail.com,2002-07-20
+Priya,Singh,priya@gmail.com,2001-11-15
+Amit,Kumar,amit@gmail.com,2000-03-10
